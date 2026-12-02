@@ -1,0 +1,29 @@
+[
+ {
+  "shape": "Split Studio",
+  "theme": "ink",
+  "axes": "light/grotesk-sans/chromatic-blue",
+  "hero": "Stage",
+  "nav": "edge-aligned retracting bar",
+  "footer": "letter close",
+  "imagery": "photographs, user 3, muted",
+  "photos": [],
+  "entry": "index.html",
+  "fingerprint": "split-studio/ink/stage/ruled-menu/showcase-room/three-praise/split-visit",
+  "sections": [
+   "hero",
+   "ruled menu",
+   "showcase room",
+   "three praise columns",
+   "split visit",
+   "footer"
+  ],
+  "signature": "the Drehspieß behind the counter, owner photo, first screen",
+  "waived": [
+   "22"
+  ],
+  "prompt": "Alpen Imbiss München, Döner, modern, strukturiert",
+  "date": "2026-12-02",
+  "mode": "build"
+ }
+]

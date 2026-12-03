@@ -75,10 +75,14 @@ a:not(.btn):active { color: var(--color-accent-deep); }
 .field__grid { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: var(--space-3xl); align-items: stretch; }
 .field__photo { aspect-ratio: 4 / 5; min-height: 440px; }
 .field__photo > img { outline-color: color-mix(in oklab, var(--color-accent-ink) 20%, transparent); }
-.praise { list-style: none; margin: 0; padding: 0; display: grid; align-content: start; border-top: var(--rule-bar) solid var(--color-accent-ink); }
-.praise > li { display: grid; gap: var(--space-sm); padding-block: var(--space-xl); border-bottom: var(--rule-hair) solid var(--color-field-rule); }
-.praise h3 { font-size: clamp(2.5rem, 3.5vw + 0.5rem, 4.5rem); }
-.praise p { color: var(--color-field-soft); max-width: 44ch; font-size: var(--text-lg); }
+.reviews { display: grid; align-content: start; border-top: var(--rule-bar) solid var(--color-accent-ink); }
+.review { margin: 0; display: grid; gap: var(--space-lg); padding-block: var(--space-xl); border-bottom: var(--rule-hair) solid var(--color-field-rule); }
+.review blockquote { margin: 0; display: grid; gap: var(--space-md); }
+.review h3 { font-size: clamp(2rem, 2.2vw + 0.75rem, 3rem); max-width: 22ch; }
+.review p { font-size: var(--text-lead); line-height: 1.45; max-width: 46ch; text-indent: -0.4em; }
+.review__by { display: flex; align-items: center; gap: var(--space-sm); color: var(--color-field-soft); font-size: var(--text-sm); }
+.review__by b { font-weight: 500; color: var(--color-accent-ink); }
+.ta-logo { flex-shrink: 0; fill: currentColor; color: var(--color-accent-ink); }
 
 /* visit: the board */
 .visit { padding-block: var(--section-gap-l) var(--section-gap); }

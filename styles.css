@@ -1,8 +1,8 @@
 /* Hallmark · shape: Conversational FAQ · genre: playful · theme: Piste (deal 3/3, seed streetfood-ner-imbiss-nchen-fb59·7f7af480·2026-12-03·r0) · job: visit · draw: dcf7af
- * hero: Ledge · nav: slab, the black sign as a bar · footer: statement · imagery: photographs, user 3 as stand-ins in three food slots (essen-1 to essen-3) · signature: the sign's black, white and blue carried into condensed capitals, with food photographs cut square and large · piste: snow, cobalt moved to the logo's blue (hue 255), the field holds the reviews
+ * hero: Poster, the owner's plate at its own ratio (no crop at any width), text on the frosted window; under 60rem the photo stays whole and the text follows it · nav: slab, the black sign as a bar · footer: statement · imagery: photographs, the owner's plate in essen-1, user 2 as stand-ins in essen-2 and essen-3 · signature: the sign's black, white and blue carried into condensed capitals, with food photographs cut square and large · piste: snow, cobalt moved to the logo's blue (hue 255), the field holds the reviews
  * axes: light/display-condensed/cool · posture: committed · contrast: pass · fold: pass · v2.0.0 */
 /* Hallmark · pre-emit critique: P4 H5 E4 S4 R4 V5 · weakest: S, the food photographs are still stand-ins; the frames are sized and named for the owner's own shots so the page is built around them */
-/* Hallmark · swap · nav drew a search-led bar, an Imbiss has nothing to search: a slab in the sign's black instead · the draw left out Band; the reviews sit on the cobalt field as a full section, not a strip · "dated rows" became the menu, an Imbiss has no programme */
+/* Hallmark · swap · hero drew Ledge; the owner asked for the plate as a full background, whole on every screen, so Poster · nav drew a search-led bar, an Imbiss has nothing to search: a slab in the sign's black instead · the draw left out Band; the reviews sit on the cobalt field as a full section, not a strip · "dated rows" became the menu, an Imbiss has no programme */
 @import url("./tokens.css");
 @import url("./base.css");
 
@@ -45,14 +45,17 @@ a:not(.btn):active { color: var(--color-accent-deep); }
 .slab__nav a:not(.btn):hover { color: var(--color-accent-ink); text-decoration: underline; }
 .slab :focus-visible { outline-color: var(--color-focus); }
 
-/* hero: Ledge, the photograph as the field above, the head resting at its base */
-.hero { padding-block: var(--space-lg) var(--space-2xl); }
-.hero__inner { display: grid; gap: var(--space-xl); }
+/* hero: Poster, the owner's plate full-bleed and never cropped (its own 1360:768), the head on the frosted window */
+.hero { position: relative; background: var(--color-paper-3); }
+.photo.hero__media { width: 100%; max-width: calc((100dvh - 74px) * 1360 / 768); margin-inline: auto; aspect-ratio: 1360 / 768; }
+.hero__media > img { object-fit: contain; outline: 0; }
+.hero__media::after { content: ""; position: absolute; inset: 0; z-index: 2; background: linear-gradient(90deg, color-mix(in oklab, var(--color-paper) 72%, transparent) 0%, color-mix(in oklab, var(--color-paper) 45%, transparent) 30%, transparent 46%); pointer-events: none; }
+.hero__content { position: absolute; inset: 0; z-index: 3; display: grid; align-items: center; }
+.hero__text { display: grid; gap: var(--space-lg); max-width: 34rem; padding-bottom: var(--space-xl); }
+.hero__text h1 { font-size: clamp(3rem, 4.4vw + 0.25rem, 6rem); max-width: 10ch; }
+.hero__text .lead { color: var(--color-ink); max-width: 30ch; }
 .photo { margin: 0; }
 .photo > img { outline: 1px solid color-mix(in oklab, var(--color-ink) 8%, transparent); outline-offset: -1px; }
-.hero__photo { height: clamp(320px, 46dvh, 560px); width: 100%; }
-.hero__base { display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); gap: var(--space-3xl); align-items: end; border-top: var(--rule-bar) solid var(--color-ink); padding-top: var(--space-lg); }
-.hero__side { display: grid; gap: var(--space-lg); padding-bottom: var(--space-xs); }
 
 /* menu: the questions start */
 .menu { padding-block: var(--section-gap) var(--section-gap-s); }
@@ -101,8 +104,12 @@ a:not(.btn):active { color: var(--color-accent-deep); }
 
 /* under 60rem everything stacks in reading order */
 @media (max-width: 60rem) {
-  .hero__base, .menu__grid, .field__head, .field__grid, .visit__grid, .footer__inner { grid-template-columns: minmax(0, 1fr); gap: var(--space-xl); }
-  .hero__photo { height: auto; aspect-ratio: 4 / 3; }
+  .menu__grid, .field__head, .field__grid, .visit__grid, .footer__inner { grid-template-columns: minmax(0, 1fr); gap: var(--space-xl); }
+  .hero__media::after { display: none; }
+  .hero { background: var(--color-paper); }
+  .photo.hero__media { max-width: none; }
+  .hero__content { position: static; }
+  .hero__text { max-width: none; padding-block: var(--space-xl) var(--space-2xl); border-bottom: var(--rule-bar) solid var(--color-ink); }
   .menu__photo { position: relative; top: auto; aspect-ratio: 4 / 3; min-height: 0; order: -1; }
   .field__photo { aspect-ratio: 4 / 3; min-height: 0; }
   .footer__nav { justify-content: flex-start; }

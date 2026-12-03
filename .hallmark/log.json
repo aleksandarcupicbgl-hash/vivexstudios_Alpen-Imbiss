@@ -1,31 +1,5 @@
 [
  {
-  "shape": "counter conversation",
-  "theme": "custom",
-  "idea": "the page is the talk at the counter and hands you the sentence to say",
-  "axes": "mid/geometric-heavy/warm",
-  "hero": "owner plate whole, question over the frosted window",
-  "nav": "black sign bar",
-  "footer": "colophon line",
-  "imagery": "owner photographs only",
-  "photos": [],
-  "entry": "index.html",
-  "fingerprint": "custom/counter-builder/tafel/voices/place",
-  "sections": [
-   "hero",
-   "order builder",
-   "tafel menu",
-   "voices",
-   "place",
-   "footer"
-  ],
-  "signature": "order builder that writes the counter sentence",
-  "waived": [],
-  "prompt": "anderes Design, nicht KI-artig, Imbiss",
-  "date": "2026-12-03",
-  "mode": "build"
- },
- {
   "shape": "Conversational FAQ",
   "theme": "piste",
   "axes": "light/display-condensed/cool",

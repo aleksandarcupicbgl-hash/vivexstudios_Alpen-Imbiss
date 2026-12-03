@@ -1,5 +1,29 @@
 [
  {
+  "shape": "Conversational FAQ",
+  "theme": "piste",
+  "axes": "light/display-condensed/cool",
+  "hero": "Ledge",
+  "nav": "slab",
+  "footer": "statement",
+  "imagery": "photographs, user 3 as stand-ins in three food slots",
+  "photos": [],
+  "entry": "index.html",
+  "fingerprint": "faq/piste/ledge/menu-split-photo/field-praise-photo/board",
+  "sections": [
+   "hero ledge",
+   "menu with food photo",
+   "reviews on cobalt field with food photo",
+   "visit board",
+   "footer statement"
+  ],
+  "signature": "sign colours in condensed caps, food photos cut square",
+  "waived": [],
+  "prompt": "Streetfood Döner Imbiss, hochmodern, 2-3 Essensfotos, Speisekarte, Bewertungen",
+  "date": "2026-12-03",
+  "mode": "build"
+ },
+ {
   "shape": "Split Studio",
   "theme": "ink",
   "axes": "light/grotesk-sans/chromatic-blue",

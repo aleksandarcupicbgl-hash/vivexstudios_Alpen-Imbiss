@@ -9,15 +9,13 @@
   --color-error: oklch(52% 0.19 27); --color-success: oklch(50% 0.12 150);
   --container: 1440px; --gutter: 64px; --gap-columns: 32px; --section-gap-s: 120px; --section-gap: 144px; --section-gap-l: 176px;
   --z-base: 1; --z-raised: 10; --z-dropdown: 100; --z-sticky: 200; --z-sticky-nav: 300; --z-modal: 400; --z-toast: 500; --z-tooltip: 600;
-  --color-paper: oklch(99% 0.004 252); --color-paper-2: oklch(96.5% 0.012 252); --color-paper-3: oklch(93% 0.02 252);
-  --color-ink: oklch(17% 0.02 258); --color-ink-2: oklch(30% 0.02 256); --color-muted: oklch(45% 0.02 254);
-  --color-rule: oklch(88% 0.015 252); --color-rule-2: oklch(93% 0.01 252);
-  --color-accent: oklch(50% 0.16 252); --color-accent-hover: oklch(43% 0.15 255); --color-accent-ink: oklch(99% 0.004 252); --color-accent-soft: oklch(94% 0.035 248); --color-accent-soft-ink: oklch(30% 0.1 255);
-  --color-field: oklch(26% 0.09 260); --color-field-ink: oklch(99% 0.004 252); --color-field-muted: oklch(84% 0.045 250); --color-field-rule: oklch(40% 0.09 258); --color-sky: oklch(78% 0.1 245);
-  --color-focus: oklch(50% 0.16 252);
-  --font-display: "Epilogue", ui-sans-serif, system-ui, sans-serif; --font-body: var(--font-display);
-  --font-outlier: "IBM Plex Mono", ui-monospace, monospace;
-  --radius-card: 12px; --radius-pill: 999px; --rule-hair: 1px; --rule-strong: 3px;
-  --shadow-card: 0 20px 40px oklch(20% 0 0 / 0.16);
-  --tracking-display: -0.04em; --display-weight: 700;
+  --color-paper: oklch(98.5% 0.005 260); --color-paper-2: oklch(95.5% 0.008 260); --color-paper-3: oklch(91% 0.01 260);
+  --color-ink: oklch(16% 0.012 260); --color-ink-2: oklch(30% 0.014 260); --color-muted: oklch(48% 0.016 260);
+  --color-rule: oklch(88% 0.01 260);
+  --color-accent: oklch(50% 0.2 255); --color-accent-deep: oklch(40% 0.17 257); --color-accent-ink: oklch(98.5% 0.004 260); --color-focus: oklch(58% 0.22 28);
+  --color-field: var(--color-accent); --color-field-soft: oklch(93% 0.035 255); --color-field-rule: oklch(68% 0.13 255); --color-night: oklch(14% 0.01 260); --color-night-soft: oklch(80% 0.012 260);
+  --font-display: "Barlow Condensed", ui-sans-serif, sans-serif; --font-body: "Barlow", ui-sans-serif, sans-serif; --font-outlier: var(--font-display);
+  --radius-card: 0; --radius-pill: 0; --rule-hair: 1px; --rule-bar: 2px;
+  --shadow-card: none;
+  --tracking-display: -0.005em; --display-weight: 800;
 }

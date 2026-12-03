@@ -3,28 +3,28 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Alpen Imbiss München, Döner vom Spieß an der Thalkirchner Straße</title>
-  <meta name="description" content="Alpen Imbiss an der Thalkirchner Straße in München: Döner, Dürüm, Falafel und Lahmacun vom Spieß, halal, zum Mitnehmen oder im Gastraum.">
+  <title>Alpen Imbiss München, Döner mit allem an der Thalkirchner Straße</title>
+  <meta name="description" content="Alpen Imbiss an der Thalkirchner Straße in München: Döner, Dürüm, Lahmacun und Falafel frisch vom Spieß, halal, zum Mitnehmen oder zum Hieressen.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@800&family=Barlow:wght@400;500&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=League+Spartan:wght@800&family=Onest:wght@400;500&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
   <a class="skip" href="#main">Zum Inhalt springen</a>
 
-  <header class="slab">
-    <div class="container slab__inner">
+  <header class="sign">
+    <div class="container sign__inner">
       <a class="wordmark" href="#main" aria-label="Alpen Imbiss, zum Seitenanfang">
         <span>Alpen</span>
         <svg class="wordmark__mark" viewBox="0 0 40 22" width="40" height="22" aria-hidden="true" focusable="false"><path d="M1 21 L13 5 L19 12 L26 1 L39 21 Z"/></svg>
         <span>Imbiss</span>
       </a>
-      <nav class="slab__nav" aria-label="Hauptnavigation">
-        <a href="#speisekarte">Speisekarte</a>
-        <a href="#bewertungen">Bewertungen</a>
-        <a href="#anfahrt">Anfahrt</a>
-        <a class="btn btn--primary btn--small" href="https://www.google.com/maps/search/?api=1&amp;query=Alpen+Imbiss+Thalkirchner+Stra%C3%9Fe+M%C3%BCnchen" target="_blank" rel="noopener">Route</a>
+      <nav class="sign__nav" aria-label="Hauptnavigation">
+        <a href="#bestellen">Bestellen</a>
+        <a href="#tafel">Speisekarte</a>
+        <a href="#wo">Anfahrt</a>
+        <a class="btn btn--accent btn--small" href="https://www.google.com/maps/search/?api=1&amp;query=Alpen+Imbiss+Thalkirchner+Stra%C3%9Fe+M%C3%BCnchen" target="_blank" rel="noopener">Route</a>
       </nav>
     </div>
   </header>
@@ -37,113 +37,170 @@
       <div class="hero__content">
         <div class="container">
           <div class="hero__text">
-            <h1 id="hero-title">Pute und Hähnchen vom Spieß</h1>
-            <p class="lead">Frisch vom Spieß, mit allem, was reingehört. Halal, an der Thalkirchner Straße.</p>
+            <h1 id="hero-title">Einmal mit allem, scharf?</h1>
+            <p class="lead">Döner, Dürüm und Lahmacun frisch vom Spieß. Halal, an der Thalkirchner Straße.</p>
             <div class="actions">
-              <a class="btn btn--primary" href="#speisekarte">Zur Speisekarte</a>
-              <a class="btn btn--secondary" href="#anfahrt">Anfahrt und Zeiten</a>
+              <a class="btn btn--accent" href="#bestellen">Döner zusammenstellen</a>
+              <a class="btn btn--line" href="#wo">So findest du uns</a>
             </div>
           </div>
         </div>
       </div>
     </section>
 
-    <section class="facts3" aria-label="Auf einen Blick">
+    <section class="order" id="bestellen" aria-labelledby="order-title">
       <div class="container">
-        <ul>
-          <li><b>Halal</b><span>Unser Fleisch ist halal.</span></li>
-          <li><b>Zum Mitnehmen</b><span>Eingepackt und warm für unterwegs.</span></li>
-          <li><b>Hier essen</b><span>Setz dich an die Holztische im Gastraum.</span></li>
-        </ul>
+        <h2 id="order-title">Sag uns, wie du ihn willst</h2>
+        <div class="order__grid">
+          <form class="order__form" data-order>
+            <fieldset class="choice">
+              <legend>Was darf’s sein?</legend>
+              <div class="chips">
+                <input type="radio" name="item" id="i1" value="Döner im Brot" checked><label for="i1">Döner im Brot</label>
+                <input type="radio" name="item" id="i2" value="Dürüm"><label for="i2">Dürüm</label>
+                <input type="radio" name="item" id="i3" value="Döner-Teller"><label for="i3">Teller</label>
+                <input type="radio" name="item" id="i4" value="Lahmacun"><label for="i4">Lahmacun</label>
+                <input type="radio" name="item" id="i5" value="Falafel im Brot"><label for="i5">Falafel</label>
+              </div>
+            </fieldset>
+            <fieldset class="choice">
+              <legend>Mit allem?</legend>
+              <div class="chips">
+                <input type="checkbox" name="mit" id="m1" value="Salat" checked><label for="m1">Salat</label>
+                <input type="checkbox" name="mit" id="m2" value="Tomate" checked><label for="m2">Tomate</label>
+                <input type="checkbox" name="mit" id="m3" value="Gurke" checked><label for="m3">Gurke</label>
+                <input type="checkbox" name="mit" id="m4" value="Rotkraut" checked><label for="m4">Rotkraut</label>
+                <input type="checkbox" name="mit" id="m5" value="Sauce" checked><label for="m5">Sauce</label>
+              </div>
+            </fieldset>
+            <fieldset class="choice">
+              <legend>Scharf?</legend>
+              <div class="chips">
+                <input type="radio" name="scharf" id="s1" value=""><label for="s1">Nein</label>
+                <input type="radio" name="scharf" id="s2" value="scharf" checked><label for="s2">Scharf</label>
+                <input type="radio" name="scharf" id="s3" value="extra scharf"><label for="s3">Extra scharf</label>
+              </div>
+            </fieldset>
+            <fieldset class="choice">
+              <legend>Hier essen oder mitnehmen?</legend>
+              <div class="chips">
+                <input type="radio" name="wo" id="w1" value="für hier"><label for="w1">Hier essen</label>
+                <input type="radio" name="wo" id="w2" value="zum Mitnehmen" checked><label for="w2">Mitnehmen</label>
+              </div>
+            </fieldset>
+          </form>
+          <div class="ticket" aria-labelledby="ticket-label">
+            <p class="ticket__label" id="ticket-label">Das sagst du an der Theke:</p>
+            <output class="ticket__say" data-say aria-live="polite">„Einmal Döner im Brot, mit allem, scharf, zum Mitnehmen.“</output>
+            <p class="ticket__note">Bestellt und bezahlt wird vor Ort, wir schneiden frisch vom Spieß.</p>
+          </div>
+        </div>
       </div>
     </section>
 
-    <section class="menu" id="speisekarte" aria-labelledby="menu-title">
-      <div class="container menu__grid">
-        <div class="menu__main">
-          <div class="menu__head">
-            <h2 id="menu-title">Was gibt’s?</h2>
-            <p class="lead">Du bestellst, wir schneiden frisch vom Spieß. Die Preise hängen über der Theke.</p>
-          </div>
-          <ol class="menu__list">
-            <li><h3>Döner</h3><p>Der Klassiker: Pute und Hähnchen im Fladenbrot, mit Salat und Sauce nach Wahl.</p></li>
-            <li><h3>Dürüm</h3><p>Alles drin, im dünnen Fladen gerollt. Perfekt für unterwegs.</p></li>
-            <li><h3>Drehspieß-Menü</h3><p>Fleisch vom Spieß mit Beilage und Getränk, für den großen Hunger.</p></li>
-            <li><h3>Lahmacun</h3><p>Dünn und knusprig, mit gewürztem Hackfleisch. Salat drauf, rollen, reinbeißen.</p></li>
-            <li><h3>Falafel</h3><p>Die fleischlose Wahl, im Brot oder als Dürüm.</p></li>
+    <section class="board" id="tafel" aria-labelledby="board-title">
+      <div class="container board__grid">
+        <div>
+          <h2 id="board-title">Alles von der Tafel</h2>
+          <ol class="dishes">
+            <li><h3>Döner</h3><p>Pute und Hähnchen im Fladenbrot, mit Salat und Sauce.</p></li>
+            <li><h3>Dürüm</h3><p>Alles drin, im dünnen Fladen gerollt. Gut für unterwegs.</p></li>
+            <li><h3>Drehspieß-Menü</h3><p>Fleisch vom Spieß mit Beilage und Getränk.</p></li>
+            <li><h3>Lahmacun</h3><p>Dünn und knusprig, mit gewürztem Hackfleisch.</p></li>
+            <li><h3>Falafel</h3><p>Ohne Fleisch, im Brot oder als Dürüm.</p></li>
             <li><h3>Pizza</h3><p>Auch als Stück auf die Hand.</p></li>
             <li><h3>Pommes</h3><p>Knusprig, als Beilage oder einfach so.</p></li>
           </ol>
         </div>
-        <figure class="photo menu__photo" data-slot="essen-2" data-alt="Ein Dürüm oder ein Falafel-Teller, von oben oder schräg fotografiert, kräftige Farben">
-          <img src="images/theke-1200.jpg" srcset="images/theke-800.jpg 800w, images/theke-1200.jpg 1200w" sizes="(min-width: 60rem) 40vw, 100vw" width="1200" height="1600" alt="Die Theke: der Drehspieß hinter der Glasvitrine, darüber die beleuchteten Speisetafeln" loading="lazy" style="object-position: 38% 50%">
+        <figure class="board__photo">
+          <div class="photo board__frame" data-slot="theke" data-alt="Die Theke mit dem Drehspieß und den beleuchteten Tafeln mit Preisen">
+            <img src="images/theke-1200.jpg" srcset="images/theke-800.jpg 800w, images/theke-1200.jpg 1200w" sizes="(min-width: 60rem) 40vw, 100vw" width="1200" height="1600" alt="Die Theke des Alpen Imbiss: oben die beleuchteten Speisetafeln, darunter der Drehspieß hinter der Glasvitrine" loading="lazy" style="object-position: 40% 50%">
+          </div>
+          <figcaption>Die Preise stehen auf den Leuchttafeln über der Theke.</figcaption>
         </figure>
       </div>
     </section>
 
-    <section class="field" id="bewertungen" aria-labelledby="reviews-title">
+    <section class="voices" aria-labelledby="voices-title">
       <div class="container">
-        <div class="field__head">
-          <h2 id="reviews-title">Wie schmeckt’s?</h2>
-          <p class="field__source">Fragt nicht uns, fragt unsere Gäste.</p>
-        </div>
-        <div class="field__grid">
-          <figure class="photo field__photo" data-slot="essen-3" data-alt="Ein Lahmacun oder eine Portion Pommes mit Sauce, nah und in kräftigen Farben">
-            <img src="images/gastraum-1200.jpg" srcset="images/gastraum-800.jpg 800w, images/gastraum-1200.jpg 1200w" sizes="(min-width: 60rem) 40vw, 100vw" width="1200" height="1600" alt="Der Gastraum mit Holztischen vor Lamellenwänden und warmen Wandleuchten" loading="lazy" style="object-position: 40% 70%">
+        <h2 id="voices-title">Was Gäste bestellen</h2>
+        <div class="voices__grid">
+          <figure class="voice">
+            <blockquote>
+              <p>„Ich frage immer nach extra Sauce, scharf und mit allem.“</p>
+              <p class="voice__more">„Ok, es ist nicht Gourmet Michelin Sterne Essen hier, aber es ist gut und schnell und billig.“</p>
+            </blockquote>
+            <figcaption><svg class="ta-logo" viewBox="0 0 24 24" width="28" height="28" role="img" aria-label="Tripadvisor"><path d="M12.006 4.295c-2.67 0-5.338.784-7.645 2.353H0l1.963 2.135a5.997 5.997 0 0 0 4.04 10.43 5.976 5.976 0 0 0 4.075-1.6L12 19.705l1.922-2.09a5.972 5.972 0 0 0 4.072 1.598 6 6 0 0 0 6-5.998 5.982 5.982 0 0 0-1.957-4.432L24 6.648h-4.35a13.573 13.573 0 0 0-7.644-2.353zM12 6.255c1.531 0 3.063.303 4.504.903C13.943 8.138 12 10.43 12 13.1c0-2.671-1.942-4.962-4.504-5.942A11.72 11.72 0 0 1 12 6.256zM6.002 9.157a4.059 4.059 0 1 1 0 8.118 4.059 4.059 0 0 1 0-8.118zm11.992.002a4.057 4.057 0 1 1 .003 8.115 4.057 4.057 0 0 1-.003-8.115zm-11.992 1.93a2.128 2.128 0 0 0 0 4.256 2.128 2.128 0 0 0 0-4.256zm11.992 0a2.128 2.128 0 0 0 0 4.256 2.128 2.128 0 0 0 0-4.256z"/></svg><span><b>ErinSings</b> aus München, 5 von 5 auf Tripadvisor, August 2013, aus dem Englischen übersetzt</span></figcaption>
           </figure>
-          <div class="reviews">
-            <figure class="review">
-              <blockquote>
-                <h3>Sehr gute Qualität, freundliche und schnelle Bedienung</h3>
-                <p>„Der Alpen Imbiss ist eine der besten Adressen in München für Döner. Die Qualität ist sehr gut, die Waren stets frisch und die Auswahl groß.“</p>
-              </blockquote>
-              <figcaption class="review__by"><svg class="ta-logo" viewBox="0 0 24 24" width="28" height="28" role="img" aria-label="Tripadvisor"><path d="M12.006 4.295c-2.67 0-5.338.784-7.645 2.353H0l1.963 2.135a5.997 5.997 0 0 0 4.04 10.43 5.976 5.976 0 0 0 4.075-1.6L12 19.705l1.922-2.09a5.972 5.972 0 0 0 4.072 1.598 6 6 0 0 0 6-5.998 5.982 5.982 0 0 0-1.957-4.432L24 6.648h-4.35a13.573 13.573 0 0 0-7.644-2.353zM12 6.255c1.531 0 3.063.303 4.504.903C13.943 8.138 12 10.43 12 13.1c0-2.671-1.942-4.962-4.504-5.942A11.72 11.72 0 0 1 12 6.256zM6.002 9.157a4.059 4.059 0 1 1 0 8.118 4.059 4.059 0 0 1 0-8.118zm11.992.002a4.057 4.057 0 1 1 .003 8.115 4.057 4.057 0 0 1-.003-8.115zm-11.992 1.93a2.128 2.128 0 0 0 0 4.256 2.128 2.128 0 0 0 0-4.256zm11.992 0a2.128 2.128 0 0 0 0 4.256 2.128 2.128 0 0 0 0-4.256z"/></svg><span><b>Poochie80</b> aus München, 5 von 5 auf Tripadvisor, Dezember 2018</span></figcaption>
-            </figure>
-            <figure class="review">
-              <blockquote>
-                <h3>Eines der besten Döner in München</h3>
-                <p>„Ok, es ist nicht Gourmet Michelin Sterne Essen hier, aber es ist gut und schnell und billig.“</p>
-              </blockquote>
-              <figcaption class="review__by"><svg class="ta-logo" viewBox="0 0 24 24" width="28" height="28" role="img" aria-label="Tripadvisor"><path d="M12.006 4.295c-2.67 0-5.338.784-7.645 2.353H0l1.963 2.135a5.997 5.997 0 0 0 4.04 10.43 5.976 5.976 0 0 0 4.075-1.6L12 19.705l1.922-2.09a5.972 5.972 0 0 0 4.072 1.598 6 6 0 0 0 6-5.998 5.982 5.982 0 0 0-1.957-4.432L24 6.648h-4.35a13.573 13.573 0 0 0-7.644-2.353zM12 6.255c1.531 0 3.063.303 4.504.903C13.943 8.138 12 10.43 12 13.1c0-2.671-1.942-4.962-4.504-5.942A11.72 11.72 0 0 1 12 6.256zM6.002 9.157a4.059 4.059 0 1 1 0 8.118 4.059 4.059 0 0 1 0-8.118zm11.992.002a4.057 4.057 0 1 1 .003 8.115 4.057 4.057 0 0 1-.003-8.115zm-11.992 1.93a2.128 2.128 0 0 0 0 4.256 2.128 2.128 0 0 0 0-4.256zm11.992 0a2.128 2.128 0 0 0 0 4.256 2.128 2.128 0 0 0 0-4.256z"/></svg><span><b>ErinSings</b> aus München, 5 von 5 auf Tripadvisor, August 2013, aus dem Englischen übersetzt</span></figcaption>
-            </figure>
-          </div>
+          <figure class="voice">
+            <blockquote>
+              <p>„Der Alpen Imbiss ist eine der besten Adressen in München für Döner.“</p>
+              <p class="voice__more">„Die Qualität ist sehr gut, die Waren stets frisch und die Auswahl groß.“</p>
+            </blockquote>
+            <figcaption><svg class="ta-logo" viewBox="0 0 24 24" width="28" height="28" role="img" aria-label="Tripadvisor"><path d="M12.006 4.295c-2.67 0-5.338.784-7.645 2.353H0l1.963 2.135a5.997 5.997 0 0 0 4.04 10.43 5.976 5.976 0 0 0 4.075-1.6L12 19.705l1.922-2.09a5.972 5.972 0 0 0 4.072 1.598 6 6 0 0 0 6-5.998 5.982 5.982 0 0 0-1.957-4.432L24 6.648h-4.35a13.573 13.573 0 0 0-7.644-2.353zM12 6.255c1.531 0 3.063.303 4.504.903C13.943 8.138 12 10.43 12 13.1c0-2.671-1.942-4.962-4.504-5.942A11.72 11.72 0 0 1 12 6.256zM6.002 9.157a4.059 4.059 0 1 1 0 8.118 4.059 4.059 0 0 1 0-8.118zm11.992.002a4.057 4.057 0 1 1 .003 8.115 4.057 4.057 0 0 1-.003-8.115zm-11.992 1.93a2.128 2.128 0 0 0 0 4.256 2.128 2.128 0 0 0 0-4.256zm11.992 0a2.128 2.128 0 0 0 0 4.256 2.128 2.128 0 0 0 0-4.256z"/></svg><span><b>Poochie80</b> aus München, 5 von 5 auf Tripadvisor, Dezember 2018</span></figcaption>
+          </figure>
         </div>
       </div>
     </section>
 
-    <section class="visit" id="anfahrt" aria-labelledby="visit-title">
-      <div class="container visit__grid">
-        <div class="visit__head">
-          <h2 id="visit-title">Wo finde ich euch?</h2>
-          <p class="lead">Halt Ausschau nach dem schwarzen Schild mit den blauen Bergen und der blauen Markise. Da sind wir.</p>
-          <div class="actions">
-            <a class="btn btn--primary" href="https://www.google.com/maps/search/?api=1&amp;query=Alpen+Imbiss+Thalkirchner+Stra%C3%9Fe+M%C3%BCnchen" target="_blank" rel="noopener">Route in Google Maps</a>
+    <section class="place" id="wo" aria-labelledby="place-title">
+      <div class="container">
+        <div class="place__head">
+          <h2 id="place-title">Schwarzes Schild, blaue Markise</h2>
+          <div class="place__facts">
+            <p class="place__addr">Thalkirchner Straße <span class="fill" data-fill="hausnummer">Nr. folgt</span>, München</p>
+            <p>Geöffnet: <span class="fill" data-fill="oeffnungszeiten">Zeiten folgen</span></p>
+            <div class="actions">
+              <a class="btn btn--accent" href="https://www.google.com/maps/search/?api=1&amp;query=Alpen+Imbiss+Thalkirchner+Stra%C3%9Fe+M%C3%BCnchen" target="_blank" rel="noopener">Route in Google Maps</a>
+            </div>
           </div>
-        <dl class="board">
-          <div><dt>Adresse</dt><dd>Thalkirchner Straße <span class="fill" data-fill="hausnummer">Nr. folgt</span>, München</dd></div>
-          <div><dt>Geöffnet</dt><dd><span class="fill" data-fill="oeffnungszeiten">Zeiten folgen</span></dd></div>
-        </dl>
         </div>
-        <figure class="photo visit__photo" data-slot="fassade" data-alt="Die Fassade des Alpen Imbiss mit Schild und Markise">
-          <img src="images/fassade-1200.jpg" srcset="images/fassade-800.jpg 800w, images/fassade-1200.jpg 1200w" sizes="(min-width: 60rem) 40vw, 100vw" width="1200" height="1600" alt="Die Fassade: schwarzes Schild mit Alpen und Imbiss und den blauen Bergen, darunter die blaue Markise" loading="lazy" style="object-position: 50% 55%">
-        </figure>
-
+        <div class="place__pics">
+          <figure class="place__pic place__pic--in">
+            <div class="photo place__frame" data-slot="gastraum" data-alt="Der Gastraum mit Holztischen und warmen Wandleuchten">
+              <img src="images/gastraum-1200.jpg" srcset="images/gastraum-800.jpg 800w, images/gastraum-1200.jpg 1200w" sizes="(min-width: 60rem) 55vw, 100vw" width="1200" height="1600" alt="Der Gastraum: Holztische und Stühle vor Lamellenwänden mit warmen Wandleuchten" loading="lazy" style="object-position: 50% 66%">
+            </div>
+            <figcaption>Drinnen: Holztische, warmes Licht, Platz für die ganze Runde.</figcaption>
+          </figure>
+          <figure class="place__pic">
+            <div class="photo place__frame" data-slot="fassade" data-alt="Die Fassade mit Schild und Markise">
+              <img src="images/fassade-1200.jpg" srcset="images/fassade-800.jpg 800w, images/fassade-1200.jpg 1200w" sizes="(min-width: 60rem) 40vw, 100vw" width="1200" height="1600" alt="Die Fassade: schwarzes Schild mit Alpen und Imbiss und den blauen Bergen, darunter die blaue Markise" loading="lazy" style="object-position: 50% 55%">
+            </div>
+            <figcaption>Draußen: Halt Ausschau nach den blauen Bergen über der Tür.</figcaption>
+          </figure>
+        </div>
       </div>
     </section>
   </main>
 
-  <footer class="footer">
-    <div class="container footer__inner">
-      <p class="footer__statement">Bis gleich an der Theke.</p>
-      <nav class="footer__nav" aria-label="Fußnavigation">
-        <a href="#speisekarte">Speisekarte</a>
-        <a href="#bewertungen">Bewertungen</a>
-        <a href="#anfahrt">Anfahrt</a>
+  <footer class="foot">
+    <div class="container foot__inner">
+      <p class="foot__name">Alpen Imbiss, Thalkirchner Straße, München</p>
+      <nav class="foot__nav" aria-label="Fußnavigation">
+        <a href="#bestellen">Bestellen</a>
+        <a href="#tafel">Speisekarte</a>
+        <a href="#wo">Anfahrt</a>
       </nav>
-      <p class="footer__legal">Alpen Imbiss, Thalkirchner Straße, München</p>
     </div>
   </footer>
 
+  <script>
+    (() => {
+      const form = document.querySelector('[data-order]'), say = document.querySelector('[data-say]');
+      if (!form || !say) return;
+      const all = [...form.querySelectorAll('input[name="mit"]')].map((i) => i.value);
+      const list = (a) => a.length < 2 ? a.join('') : a.slice(0, -1).join(', ') + ' und ' + a[a.length - 1];
+      const update = () => {
+        const d = new FormData(form);
+        const mit = d.getAll('mit'), ohne = all.filter((v) => !mit.includes(v));
+        const extras = mit.length === all.length ? 'mit allem' : mit.length === 0 ? 'ohne alles' : ohne.length <= 2 ? 'ohne ' + list(ohne) : 'mit ' + list(mit);
+        const parts = ['Einmal ' + d.get('item'), extras, d.get('scharf'), d.get('wo')].filter(Boolean);
+        say.textContent = '„' + parts.join(', ') + '.“';
+      };
+      form.addEventListener('change', update);
+      update();
+    })();
+  </script>
   <script>window.hallmarkSlots = (m) => { for (const [k, v] of Object.entries(m)) { const s = document.querySelector(`[data-slot="${k}"]`); if (!s) continue; const im = new Image(); im.src = typeof v === 'string' ? v : v.src; im.alt = (typeof v === 'object' && v.alt) || s.dataset.alt || ''; s.querySelectorAll(':scope > img').forEach((o) => o.remove()); s.prepend(im); } };
 document.querySelectorAll('[data-slot] img').forEach((i) => { if (i.complete && !i.naturalWidth) i.remove(); else i.addEventListener('error', () => i.remove(), { once: true }); });</script>
 </body>

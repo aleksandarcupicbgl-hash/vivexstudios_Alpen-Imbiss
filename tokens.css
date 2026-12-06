@@ -1,5 +1,5 @@
 :root {
-  color-scheme: dark;
+  color-scheme: light;
   --space-3xs: 2px; --space-2xs: 4px; --space-xs: 8px; --space-sm: 12px; --space-md: 16px; --space-lg: 24px; --space-xl: 40px; --space-2xl: 64px; --space-3xl: 96px; --space-4xl: 144px;
   --text-xs: 0.8125rem; --text-sm: 0.875rem; --text-md: 1rem; --text-lg: 1.25rem; --text-xl: 1.5625rem; --text-2xl: 1.953rem; --text-3xl: 2.441rem;
   --text-display-s: clamp(2.25rem, 4vw + 0.5rem, 3.75rem); --text-display: clamp(2.75rem, 5vw + 1rem, 5.25rem);
@@ -9,13 +9,12 @@
   --color-error: oklch(52% 0.19 27); --color-success: oklch(50% 0.12 150);
   --container: 1440px; --gutter: 64px; --gap-columns: 32px; --section-gap-s: 120px; --section-gap: 144px; --section-gap-l: 176px;
   --z-base: 1; --z-raised: 10; --z-dropdown: 100; --z-sticky: 200; --z-sticky-nav: 300; --z-modal: 400; --z-toast: 500; --z-tooltip: 600;
-  --color-paper: oklch(14% 0.01 260); --color-paper-2: oklch(19% 0.012 260); --color-paper-3: oklch(24% 0.014 260);
-  --color-ink: oklch(97% 0.004 260); --color-ink-2: oklch(86% 0.01 260); --color-muted: oklch(72% 0.014 260);
-  --color-rule: oklch(32% 0.014 260); --color-snow: oklch(98.5% 0.005 260); --color-snow-ink: oklch(16% 0.012 260);
-  --color-accent: oklch(50% 0.2 255); --color-accent-deep: oklch(40% 0.17 257); --color-accent-ink: oklch(98.5% 0.004 260); --color-accent-text: oklch(74% 0.13 250); --color-focus: oklch(62% 0.21 28);
-  --color-field: var(--color-accent); --color-field-soft: oklch(93% 0.035 255); --color-field-rule: oklch(68% 0.13 255); --color-night: oklch(10% 0.008 260); --color-night-soft: oklch(80% 0.012 260);
-  --font-display: "Barlow Condensed", ui-sans-serif, sans-serif; --font-body: "Barlow", ui-sans-serif, sans-serif; --font-outlier: var(--font-display);
-  --radius-card: 0; --radius-pill: 0; --rule-hair: 1px; --rule-bar: 2px;
-  --shadow-card: none;
-  --tracking-display: -0.005em; --display-weight: 800;
+  --color-paper: oklch(99.5% 0.002 95); --color-paper-2: oklch(96.5% 0.005 95); --color-paper-3: oklch(92% 0.007 95);
+  --color-ink: oklch(10% 0.006 95); --color-ink-2: oklch(16% 0.006 95); --color-muted: oklch(40% 0.008 95);
+  --color-rule: oklch(10% 0.006 95);
+  --color-accent: oklch(88% 0.18 95); --color-accent-ink: oklch(10% 0.006 95); --color-focus: oklch(48% 0.1 110);
+  --font-display: "Libre Franklin", ui-sans-serif, system-ui, sans-serif; --font-body: var(--font-display);
+  --font-outlier: var(--font-display);
+  --radius-card: 0; --radius-pill: 0; --rule-hair: 1px; --rule-bar: 3px; --shadow-card: none;
+  --tracking-display: -0.03em; --display-weight: 900;
 }

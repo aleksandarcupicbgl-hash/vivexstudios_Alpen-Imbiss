@@ -2,6 +2,7 @@
  * hero: Poster, the owner's plate whole at its own ratio with a flush ink block over the frosted window, under 64rem the block follows the photo · nav: ruled cells, Route as the ink cell · footer: ink band with one line · imagery: owner photographs in full colour (food must read as food, so the duotone is lifted), plate, counter, facade, room · signature: the plate whole beside a black block of capitals, the menu as a boxed index
  * axes: light/grotesk-heavy/chromatic-yellow · posture: committed · contrast: pass · fold: pass · v2.0.0 */
 /* Hallmark · pre-emit critique: P4 H4 E4 S4 R4 V4 · weakest: S, the menu has no prices, so the index carries numbers and the counter photo carries the boards */
+/* Hallmark · answered: the Tripadvisor badge keeps its brand green (owl in ink on the green disc), the only second colour, because it is their mark, not ours */
 @import url("./tokens.css");
 @import url("./base.css");
 
@@ -87,7 +88,7 @@ a:not([class]):hover { background: var(--color-accent); color: var(--color-accen
 .statement p { font-weight: 900; font-size: var(--text-display); text-transform: uppercase; letter-spacing: var(--tracking-display); line-height: 1; max-width: 28ch; text-wrap: balance; }
 .byline { display: flex; align-items: center; gap: var(--space-sm); color: var(--color-muted); }
 .byline b { color: var(--color-ink); }
-.ta-logo { flex: none; fill: currentColor; color: var(--color-ink); }
+.ta-logo { flex: none; box-sizing: content-box; width: 24px; height: 24px; padding: var(--space-2xs); border-radius: 50%; background: var(--color-tripadvisor); fill: var(--color-tripadvisor-ink); }
 .reviews__cells { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr) minmax(0, 0.8fr); }
 .review { margin: 0; padding: var(--space-lg); display: grid; gap: var(--space-lg); align-content: space-between; }
 .review blockquote { margin: 0; }

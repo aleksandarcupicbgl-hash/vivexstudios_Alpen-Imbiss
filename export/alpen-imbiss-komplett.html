@@ -23,6 +23,7 @@
   --color-paper: oklch(99.5% 0.002 95); --color-paper-2: oklch(96.5% 0.005 95); --color-paper-3: oklch(92% 0.007 95);
   --color-ink: oklch(10% 0.006 95); --color-ink-2: oklch(16% 0.006 95); --color-muted: oklch(40% 0.008 95);
   --color-rule: oklch(10% 0.006 95);
+  --color-tripadvisor: oklch(80.7% 0.163 162.8); --color-tripadvisor-ink: oklch(10% 0.006 95);
   --color-accent: oklch(88% 0.18 95); --color-accent-ink: oklch(10% 0.006 95); --color-focus: oklch(48% 0.1 110);
   --font-display: "Libre Franklin", ui-sans-serif, system-ui, sans-serif; --font-body: var(--font-display);
   --font-outlier: var(--font-display);
@@ -133,7 +134,7 @@ a:not([class]):hover { background: var(--color-accent); color: var(--color-accen
 .statement p { font-weight: 900; font-size: var(--text-display); text-transform: uppercase; letter-spacing: var(--tracking-display); line-height: 1; max-width: 28ch; text-wrap: balance; }
 .byline { display: flex; align-items: center; gap: var(--space-sm); color: var(--color-muted); }
 .byline b { color: var(--color-ink); }
-.ta-logo { flex: none; fill: currentColor; color: var(--color-ink); }
+.ta-logo { flex: none; box-sizing: content-box; width: 24px; height: 24px; padding: var(--space-2xs); border-radius: 50%; background: var(--color-tripadvisor); fill: var(--color-tripadvisor-ink); }
 .reviews__cells { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr) minmax(0, 0.8fr); }
 .review { margin: 0; padding: var(--space-lg); display: grid; gap: var(--space-lg); align-content: space-between; }
 .review blockquote { margin: 0; }

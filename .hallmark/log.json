@@ -1,5 +1,31 @@
 [
  {
+  "shape": "Poster Menu",
+  "theme": "brutal",
+  "axes": "light/grotesk-heavy/chromatic-yellow",
+  "hero": "Poster, plate whole with flush ink block",
+  "nav": "ruled cells, ink Route cell",
+  "footer": "ink band, one line",
+  "imagery": "owner photographs, full colour",
+  "photos": [],
+  "entry": "index.html",
+  "fingerprint": "poster/brutal/plate-block/glance-cells/boxed-menu/statement/visit-cells",
+  "sections": [
+   "hero",
+   "glance cells",
+   "boxed menu",
+   "statement reviews",
+   "visit cells",
+   "footer"
+  ],
+  "signature": "plate whole beside a black block of capitals",
+  "waived": [],
+  "prompt": "cooler Hallmark-Stil, Primärfarbe weiß",
+  "date": "2026-12-06",
+  "mode": "redesign",
+  "depth": "restyle"
+ },
+ {
   "shape": "Conversational FAQ",
   "theme": "piste",
   "axes": "light/display-condensed/cool",

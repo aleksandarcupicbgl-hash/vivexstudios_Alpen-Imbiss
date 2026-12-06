@@ -13,7 +13,7 @@
   --color-ink: oklch(10% 0.006 95); --color-ink-2: oklch(16% 0.006 95); --color-muted: oklch(40% 0.008 95);
   --color-rule: oklch(10% 0.006 95);
   --color-tripadvisor: oklch(80.7% 0.163 162.8); --color-tripadvisor-ink: oklch(10% 0.006 95);
-  --color-accent: oklch(88% 0.18 95); --color-accent-ink: oklch(10% 0.006 95); --color-focus: oklch(48% 0.1 110);
+  --color-accent: oklch(50% 0.19 258); --color-accent-ink: oklch(99.5% 0.002 95); --color-focus: oklch(50% 0.19 258); --color-focus-on-ink: oklch(78% 0.12 250);
   --font-display: "Libre Franklin", ui-sans-serif, system-ui, sans-serif; --font-body: var(--font-display);
   --font-outlier: var(--font-display);
   --radius-card: 0; --radius-pill: 0; --rule-hair: 1px; --rule-bar: 3px; --shadow-card: none;

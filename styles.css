@@ -1,6 +1,6 @@
-/* Hallmark · shape: Poster Menu (hero, glance cells, boxed menu, statement, visit cells) · genre: editorial · theme: Brutal (deal 3/3, seed ner-imbiss-nchen-streetfood-7f01·7f7af480·2026-12-06·r0) · job: visit · draw: manual
- * hero: Poster, the owner's plate whole at its own ratio with a flush ink block over the frosted window, under 64rem the block follows the photo · nav: ruled cells, Route as the ink cell · footer: ink band with one line · imagery: owner photographs in full colour (food must read as food, so the duotone is lifted), plate, counter, facade, room · signature: the plate whole beside a black block of capitals, the menu as a boxed index
- * axes: light/grotesk-heavy/chromatic-yellow · posture: committed · contrast: pass · fold: pass · v2.0.0 */
+/* Hallmark · shape: Poster Menu (hero, boxed menu, statement, visit cells, mountain footer) · genre: editorial · theme: Brutal (deal 3/3, seed ner-imbiss-nchen-streetfood-7f01·7f7af480·2026-12-06·r0) · job: visit · draw: manual
+ * hero: Poster, the owner's plate whole at its own ratio with a flush ink block over the frosted window, under 64rem the block follows the photo · nav: ruled cells, Route as the ink cell · footer: ink band with one line · imagery: owner photographs in full colour (food must read as food, so the duotone is lifted), plate, counter, facade, room · signature: the plate whole beside a black block of capitals, the sign's blue mountains as the one colour, cut huge into the footer
+ * axes: light/grotesk-heavy/chromatic-blue · posture: committed · contrast: pass · fold: pass · v2.0.0 */
 /* Hallmark · pre-emit critique: P4 H4 E4 S4 R4 V4 · weakest: S, the menu has no prices, so the index carries numbers and the counter photo carries the boards */
 /* Hallmark · answered: the Tripadvisor badge keeps its brand green (owl in ink on the green disc), the only second colour, because it is their mark, not ours */
 @import url("./tokens.css");
@@ -34,7 +34,7 @@ a:not([class]):hover { background: var(--color-accent); color: var(--color-accen
 .mast { position: sticky; top: 0; z-index: var(--z-sticky-nav); background: var(--color-paper); border-bottom: var(--rule-bar) solid var(--color-rule); }
 .mast__inner { display: flex; align-items: stretch; justify-content: space-between; min-height: 64px; }
 .wordmark { display: inline-flex; align-items: center; gap: var(--space-xs); font-weight: 900; font-size: var(--text-xl); text-transform: uppercase; letter-spacing: var(--tracking-display); text-decoration: none; }
-.wordmark__mark { fill: var(--color-ink); }
+.wordmark__mark { fill: var(--color-accent); }
 .mast__nav { display: flex; align-items: stretch; margin-right: calc(var(--gutter) * -1); }
 .mast__link { display: flex; align-items: center; padding: 0 var(--space-lg); border-left: var(--rule-bar) solid var(--color-rule); font-weight: 700; text-decoration: none; }
 .mast__link:hover { background: var(--color-accent); color: var(--color-accent-ink); }
@@ -53,16 +53,7 @@ a:not([class]):hover { background: var(--color-accent); color: var(--color-accen
 .hero .btn--paper:hover { background: var(--color-accent); color: var(--color-accent-ink); border-color: var(--color-accent); }
 .hero .btn--line { background: transparent; color: var(--color-paper); border-color: var(--color-paper); }
 .hero .btn--line:hover { background: var(--color-paper); color: var(--color-ink); }
-.hero :focus-visible { outline-color: var(--color-accent); }
-
-/* glance */
-.glance { padding-block: var(--section-gap-s) 0; }
-.glance__cells { grid-template-columns: 2fr 1fr 1fr; }
-.glance__cells > li { display: grid; align-content: end; gap: var(--space-xs); min-height: 15rem; padding: var(--space-lg); }
-.glance__cells b { font-weight: 900; font-size: var(--text-3xl); text-transform: uppercase; letter-spacing: var(--tracking-display); line-height: 1; overflow-wrap: break-word; }
-.glance__lead b { font-size: var(--text-display); }
-.glance__cells span { color: var(--color-muted); }
-.glance__cells .cell--ink span { color: var(--color-paper-3); }
+.hero :focus-visible { outline-color: var(--color-focus-on-ink); }
 
 /* section heads */
 .head { display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); gap: var(--gap-columns); align-items: end; padding-top: var(--space-lg); border-top: var(--rule-bar) solid var(--color-rule); margin-bottom: var(--space-xl); }
@@ -110,13 +101,16 @@ a:not([class]):hover { background: var(--color-accent); color: var(--color-accen
 .fill { display: inline-block; font-size: var(--text-md); font-weight: 400; text-transform: none; letter-spacing: 0; vertical-align: middle; border: var(--rule-hair) dashed var(--color-muted); padding: var(--space-2xs) var(--space-sm); color: var(--color-muted); }
 
 /* footer */
-.foot { background: var(--color-ink); color: var(--color-paper); padding-block: var(--space-3xl) var(--space-xl); }
-.foot__inner { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: var(--space-xl) var(--gap-columns); align-items: end; }
+.foot { position: relative; overflow: hidden; background: var(--color-ink); color: var(--color-paper); padding-block: var(--space-4xl) var(--space-xl); }
+.foot__mark { position: absolute; right: max(var(--gutter), calc((100% - var(--container)) / 2 + var(--gutter))); bottom: 0; width: min(38%, 34rem); height: auto; transform: translateY(5%); fill: var(--color-accent); pointer-events: none; }
+.foot__inner { position: relative; z-index: var(--z-base); }
+.foot__inner { display: grid; grid-template-columns: minmax(0, 1fr); gap: var(--space-xl); max-width: calc(var(--container) * 0.55); margin-inline: 0; }
+.foot > .foot__inner { margin-inline: max(0px, calc((100% - var(--container)) / 2)); }
 .foot__line { font-weight: 900; font-size: var(--text-section); text-transform: uppercase; letter-spacing: var(--tracking-display); line-height: 1; }
 .foot__nav { display: flex; gap: var(--space-lg); font-weight: 700; }
 .foot__nav a:hover { background: var(--color-accent); color: var(--color-accent-ink); }
-.foot__legal { grid-column: 1 / -1; padding-top: var(--space-md); border-top: var(--rule-hair) solid var(--color-muted); color: var(--color-paper-3); font-size: var(--text-sm); }
-.foot :focus-visible { outline-color: var(--color-accent); }
+.foot__legal { grid-column: 1 / -1; padding-top: var(--space-md); border-top: var(--rule-hair) solid var(--color-muted); color: var(--color-paper); font-size: var(--text-sm); }
+.foot :focus-visible { outline-color: var(--color-focus-on-ink); }
 
 @media (max-width: 64rem) {
   .mast__link:not(.mast__link--ink) { display: none; }
@@ -124,9 +118,6 @@ a:not([class]):hover { background: var(--color-accent); color: var(--color-accen
   .photo.hero__media { position: relative; inset: auto; aspect-ratio: 1360 / 768; }
   .hero__block { position: static; width: auto; padding: var(--space-xl) var(--gutter); }
   .hero h1 { font-size: clamp(2.75rem, 11vw, 4.5rem); max-width: none; }
-  .glance__cells { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); }
-  .glance__lead { grid-column: 1 / -1; }
-  .glance__cells > li { min-height: 10rem; }
   .head { grid-template-columns: minmax(0, 1fr); gap: var(--space-sm); }
   .menu__cells, .reviews__cells { grid-template-columns: minmax(0, 1fr); }
   .photo.menu__photo { min-height: 0; aspect-ratio: 4 / 5; }
@@ -136,10 +127,11 @@ a:not([class]):hover { background: var(--color-accent); color: var(--color-accen
   .visit__hours { grid-column: 1 / 2; }
   .visit__route { grid-column: 2 / 3; min-height: 7rem; }
   .photo.visit__room { grid-column: 1 / -1; min-height: 0; aspect-ratio: 4 / 3; }
-  .foot__inner { grid-template-columns: minmax(0, 1fr); }
+  .foot { padding-bottom: 0; display: flex; flex-direction: column; }
+  .foot > .foot__inner { max-width: none; }
+  .foot__mark { position: static; display: block; order: 2; width: 70%; margin: var(--space-2xl) var(--gutter) 0 auto; transform: translateY(5%); }
 }
 @media (max-width: 40rem) {
-  .glance__cells { grid-template-columns: minmax(0, 1fr); }
   .menu__list > li { grid-template-columns: 3.5rem minmax(0, 1fr); }
   .menu__no { font-size: var(--text-2xl); }
   .visit__hours, .visit__route { grid-column: 1 / -1; }

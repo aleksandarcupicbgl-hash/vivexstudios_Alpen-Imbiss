@@ -1,8 +1,8 @@
 /* Hallmark · shape: Poster Menu (hero, boxed menu, statement, visit cells, mountain footer) · genre: editorial · theme: Brutal (deal 3/3, seed ner-imbiss-nchen-streetfood-7f01·7f7af480·2026-12-06·r0) · job: visit · draw: manual
- * hero: Poster, the owner's plate whole at its own ratio with a flush ink block over the frosted window, under 64rem the block follows the photo · nav: ruled cells, Route as the ink cell · footer: ink band with one line · imagery: owner photographs in full colour (food must read as food, so the duotone is lifted), plate, counter, facade, room · signature: the plate whole beside a black block of capitals, the sign's blue mountains as the one colour, cut huge into the footer
+ * hero: Poster, the owner's plate full-bleed edge to edge, a flush ink block set on the frosted window, under 64rem the plate stays whole and the block follows it · nav: ruled cells, Route as the ink cell · footer: ink band with one line · imagery: owner photographs in full colour (food must read as food, so the duotone is lifted), plate, counter, facade, room · signature: the plate whole beside a black block of capitals, the sign's blue mountains as the one colour, cut huge into the footer
  * axes: light/grotesk-heavy/chromatic-blue · posture: committed · contrast: pass · fold: pass · v2.0.0 */
 /* Hallmark · pre-emit critique: P4 H4 E4 S4 R4 V4 · weakest: S, the menu has no prices, so the index carries numbers and the counter photo carries the boards */
-/* Hallmark · answered: the Tripadvisor badge keeps its brand green (owl in ink on the green disc), the only second colour, because it is their mark, not ours */
+/* Hallmark · answered: the Tripadvisor badge keeps its brand green (owl in ink on the green disc), the only second colour, because it is their mark, not ours; the five review stars are gold, the rating's own colour, set beside the green */
 @import url("./tokens.css");
 @import url("./base.css");
 
@@ -43,10 +43,10 @@ a:not([class]):hover { background: var(--color-accent); color: var(--color-accen
 
 /* hero */
 .hero { border-bottom: var(--rule-bar) solid var(--color-rule); background: var(--color-paper-3); }
-.hero__stage { position: relative; width: 100%; max-width: calc((100dvh - 67px) * 1360 / 768); margin-inline: auto; aspect-ratio: 1360 / 768; }
+.hero__stage { position: relative; width: 100%; height: min(calc(100dvh - 67px), calc(100vw * 768 / 1360)); min-height: 34rem; }
 .photo.hero__media { position: absolute; inset: 0; }
-.hero__media > img { object-fit: contain; }
-.hero__block { position: absolute; z-index: var(--z-raised); left: 0; top: 0; bottom: 0; width: 37%; display: grid; align-content: center; gap: var(--space-lg); padding: var(--space-xl) var(--space-xl) var(--space-xl) max(var(--space-xl), calc((100vw - var(--container)) / 2 + var(--gutter) - (100vw - 100%) / 2)); background: var(--color-ink); color: var(--color-paper); }
+.hero__media > img { object-fit: cover; object-position: 70% 50%; }
+.hero__block { --hero-off: clamp(var(--space-xl), calc((100% - var(--container)) / 2 + var(--gutter)), 10rem); --hero-measure: clamp(24rem, 28vw, 30rem); position: absolute; z-index: var(--z-raised); left: 0; top: var(--space-3xl); bottom: var(--space-3xl); width: calc(var(--hero-off) + var(--hero-measure) + var(--space-xl)); display: grid; align-content: center; gap: var(--space-lg); padding: var(--space-xl) var(--space-xl) var(--space-xl) var(--hero-off); background: var(--color-ink); color: var(--color-paper); }
 .hero h1 { font-size: clamp(2.5rem, 4.6vw, 5rem); max-width: 8ch; }
 .hero__lead { font-size: var(--text-lead); line-height: 1.4; max-width: 26ch; }
 .hero .btn--paper { border-color: var(--color-paper); }
@@ -79,6 +79,8 @@ a:not([class]):hover { background: var(--color-accent); color: var(--color-accen
 .statement p { font-weight: 900; font-size: var(--text-display); text-transform: uppercase; letter-spacing: var(--tracking-display); line-height: 1; max-width: 28ch; text-wrap: balance; }
 .byline { display: flex; align-items: center; gap: var(--space-sm); color: var(--color-muted); }
 .byline b { color: var(--color-ink); }
+.stars { display: block; width: 128px; height: 24px; fill: var(--color-gold); }
+.stars--lg { width: 192px; height: 36px; }
 .ta-logo { flex: none; box-sizing: content-box; width: 24px; height: 24px; padding: var(--space-2xs); border-radius: 50%; background: var(--color-tripadvisor); fill: var(--color-tripadvisor-ink); }
 .reviews__cells { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr) minmax(0, 0.8fr); }
 .review { margin: 0; padding: var(--space-lg); display: grid; gap: var(--space-lg); align-content: space-between; }
@@ -114,8 +116,9 @@ a:not([class]):hover { background: var(--color-accent); color: var(--color-accen
 
 @media (max-width: 64rem) {
   .mast__link:not(.mast__link--ink) { display: none; }
-  .hero__stage { max-width: none; aspect-ratio: auto; }
+  .hero__stage { height: auto; min-height: 0; }
   .photo.hero__media { position: relative; inset: auto; aspect-ratio: 1360 / 768; }
+  .hero__media > img { object-fit: contain; }
   .hero__block { position: static; width: auto; padding: var(--space-xl) var(--gutter); }
   .hero h1 { font-size: clamp(2.75rem, 11vw, 4.5rem); max-width: none; }
   .head { grid-template-columns: minmax(0, 1fr); gap: var(--space-sm); }

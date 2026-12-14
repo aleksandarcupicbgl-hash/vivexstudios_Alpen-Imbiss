@@ -82,7 +82,6 @@ a:not([class]):hover { background: var(--color-accent); color: var(--color-accen
 .byline { display: flex; align-items: center; gap: var(--space-sm); color: var(--color-muted); }
 .byline b { color: var(--color-ink); }
 .stars { display: block; width: 128px; height: 24px; fill: var(--color-gold); }
-.stars__off { fill: none; stroke: var(--color-gold); stroke-width: 1.5; }
 .cell--ink.review .byline, .cell--ink.review .byline b { color: var(--color-paper); }
 .stars--lg { width: 192px; height: 36px; }
 .ta-logo { flex: none; box-sizing: content-box; width: 24px; height: 24px; padding: var(--space-2xs); border-radius: 50%; background: var(--color-tripadvisor); fill: var(--color-tripadvisor-ink); }

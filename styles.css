@@ -100,7 +100,7 @@ a:not([class]):hover { background: var(--color-accent); color: var(--color-accen
 .cells > .visit__route:hover { background: var(--color-accent); color: var(--color-accent-ink); }
 .photo.visit__room { grid-column: 6 / 13; min-height: 18rem; }
 .visit__label { color: var(--color-muted); }
-.visit__big { font-weight: 900; font-size: var(--text-section); text-transform: uppercase; letter-spacing: var(--tracking-display); line-height: 1; }
+.visit__big { font-weight: 900; font-size: var(--text-section); text-transform: uppercase; letter-spacing: var(--tracking-display); line-height: 1; text-wrap: balance; }
 .fill { display: inline-block; font-size: var(--text-md); font-weight: 400; text-transform: none; letter-spacing: 0; vertical-align: middle; border: var(--rule-hair) dashed var(--color-muted); padding: var(--space-2xs) var(--space-sm); color: var(--color-muted); }
 
 /* footer */

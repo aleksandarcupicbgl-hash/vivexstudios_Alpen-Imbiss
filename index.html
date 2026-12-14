@@ -33,9 +33,11 @@
   <main id="main">
     <section class="hero" aria-labelledby="hero-title">
       <div class="hero__stage">
-        <img class="hero__bg" src="images/hero-doener-768.jpg" width="768" height="1360" alt="" aria-hidden="true">
         <figure class="photo hero__media" data-slot="essen-1" data-alt="Ein Döner im Brot in Papier, auf der Theke im blauen Licht, dahinter der Spieß und die Speisetafeln">
-          <img src="images/hero-doener-768.jpg" width="768" height="1360" alt="Ein Döner im Fladenbrot mit Hähnchen, Tomate, Rotkraut und Krautsalat, in Papier auf der Edelstahltheke, im blauen Licht, dahinter unscharf der Drehspieß und die Speisetafeln" fetchpriority="high">
+          <picture>
+            <source media="(min-width: 64.0625rem)" srcset="images/hero-quer-1360.jpg" width="1360" height="768">
+            <img src="images/hero-doener-768.jpg" width="768" height="1360" alt="Ein Döner im Fladenbrot mit Hähnchen, Tomate, Rotkraut und Krautsalat, in Papier auf der Edelstahltheke, im blauen Licht, dahinter unscharf der Drehspieß und die Speisetafeln" fetchpriority="high">
+          </picture>
         </figure>
         <div class="hero__block">
           <h1 id="hero-title">Döner vom Spieß</h1>

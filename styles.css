@@ -1,8 +1,11 @@
 /* Hallmark · shape: Poster Menu (hero, boxed menu, statement, visit cells, mountain footer) · genre: editorial · theme: Brutal (deal 3/3, seed ner-imbiss-nchen-streetfood-7f01·7f7af480·2026-12-06·r0) · job: visit · draw: manual
- * hero: Poster, the owner's plate full-bleed at every width, the head set straight on the photo over the dark table, a soft ink shade from the left and the foot for reading (by request: no block) · nav: ruled cells, Route as the ink cell · footer: ink band with one line · imagery: owner photographs in full colour (food must read as food, so the duotone is lifted), plate, counter, facade, room · signature: the plate whole beside a black block of capitals, the sign's blue mountains as the one colour, cut huge into the footer
- * axes: light/grotesk-heavy/chromatic-blue · posture: committed · contrast: pass · fold: pass · v2.0.0 */
+ * hero: Poster, the owner's döner in the counter's blue light: wide, the photo stands sharp at full height on the right over its own blurred light, the head on that light at left; under 64rem the photo fills the screen and the head sits on the steel at its foot (by request: no block) · nav: ruled cells, Route as the ink cell · footer: ink band with one line · imagery: owner photographs in full colour (food must read as food, so the duotone is lifted), plate, counter, facade, room · signature: the plate whole beside a black block of capitals, the sign's blue mountains as the one colour, cut huge into the footer
+ * axes: light/grotesk-heavy/chromatic-blue · posture: committed · contrast: pass · fold: pass · surface: absolute (dish cells only) · v2.0.0 */
 /* Hallmark · pre-emit critique: P4 H4 E4 S4 R4 V4 · weakest: S, the menu has no prices, so the index carries numbers and the counter photo carries the boards */
 /* Hallmark · answered: the Tripadvisor badge keeps its brand green (owl in ink on the green disc), the only second colour, because it is their mark, not ours; the five review stars are gold, the rating's own colour, set beside the green */
+/* Hallmark · waive 83 · five owner photographs below the hero · the owner asked for the Döner and the Döner-Teller beside the menu, and the room and facade show where to eat */
+/* Hallmark · waive 7b · pure white only behind the two dish photos · the owner's dish photos are cut out on pure white, so the cell matches them edge to edge */
+/* Hallmark · waive 22 · zero chroma on --color-photo-white · the dish photos' own white background has no tint, a tinted cell would show a seam */
 @import url("./tokens.css");
 @import url("./base.css");
 
@@ -43,12 +46,13 @@ a:not([class]):hover { background: var(--color-accent); color: var(--color-accen
 
 /* hero */
 .hero { border-bottom: var(--rule-bar) solid var(--color-rule); background: var(--color-ink); color: var(--color-paper); }
-.hero__stage { position: relative; width: 100%; height: min(calc(100dvh - 67px), calc(100vw * 768 / 1360)); min-height: 36rem; overflow: hidden; }
-.photo.hero__media { position: absolute; inset: 0; }
-.hero__media > img { object-fit: cover; object-position: 62% 50%; }
-.hero__stage::after { content: ""; position: absolute; inset: 0; z-index: 2; pointer-events: none; background: linear-gradient(90deg, color-mix(in oklab, var(--color-ink) 62%, transparent) 0%, color-mix(in oklab, var(--color-ink) 30%, transparent) 30%, transparent 48%), linear-gradient(0deg, color-mix(in oklab, var(--color-ink) 55%, transparent) 0%, transparent 45%); }
-.hero__block { --hero-off: clamp(var(--space-xl), calc((100% - var(--container)) / 2 + var(--gutter)), 10rem); position: absolute; z-index: var(--z-raised); left: var(--hero-off); bottom: clamp(var(--space-xl), 9vh, var(--space-3xl)); width: min(34rem, 36%); display: grid; gap: var(--space-lg); color: var(--color-paper); text-shadow: 0 1px 2px color-mix(in oklab, var(--color-ink) 45%, transparent); }
-.hero h1 { font-size: clamp(3rem, 5.6vw, 6rem); max-width: 8ch; }
+.hero__stage { --hero-off: clamp(var(--space-xl), calc((100% - var(--container)) / 2 + var(--gutter)), 10rem); position: relative; width: 100%; height: clamp(36rem, calc(100dvh - 67px), 60rem); overflow: hidden; isolation: isolate; }
+.hero__bg { position: absolute; inset: -8%; width: 116%; height: 116%; max-width: none; object-fit: cover; object-position: 50% 12%; filter: blur(48px) brightness(0.5) saturate(1.4); z-index: 0; }
+.photo.hero__media { color: var(--color-paper); position: absolute; z-index: 2; top: 0; bottom: 0; right: var(--hero-off); left: auto; height: auto; aspect-ratio: 768 / 1360; background: var(--color-ink); }
+.hero__media > img { object-fit: cover; object-position: 50% 50%; }
+.hero__stage::after { content: ""; position: absolute; inset: 0; z-index: 1; pointer-events: none; background: linear-gradient(90deg, color-mix(in oklab, var(--color-ink) 55%, transparent) 0%, color-mix(in oklab, var(--color-ink) 20%, transparent) 55%, transparent 100%); }
+.hero__block { position: absolute; z-index: var(--z-raised); left: var(--hero-off); top: 50%; transform: translateY(-50%); width: min(40rem, 46%); display: grid; gap: var(--space-lg); color: var(--color-paper); }
+.hero h1 { font-size: clamp(3rem, 6.4vw, 7rem); max-width: 8ch; }
 .hero__lead { font-size: var(--text-lead); line-height: 1.4; max-width: 26ch; }
 .hero .btn { text-shadow: none; }
 .hero .btn--paper { border-color: var(--color-paper); }
@@ -73,6 +77,13 @@ a:not([class]):hover { background: var(--color-accent); color: var(--color-accen
 .menu__list > li > div { padding: var(--space-md) var(--space-lg); display: grid; gap: var(--space-3xs); }
 .menu__list p { color: var(--color-muted); }
 .photo.menu__photo { min-height: 28rem; }
+
+.menu__dishes { grid-template-columns: repeat(2, minmax(0, 1fr)); border-top: 0; }
+.cells > .dish { margin: 0; display: grid; grid-template-rows: 1fr auto; background: var(--color-photo-white); }
+.dish__pic { position: relative; aspect-ratio: 4 / 3; min-width: 0; }
+.dish__pic > img { position: absolute; inset: var(--space-lg); width: calc(100% - 2 * var(--space-lg)); height: calc(100% - 2 * var(--space-lg)); object-fit: contain; }
+.dish figcaption { padding: var(--space-md) var(--space-lg) var(--space-lg); border-top: var(--rule-hair) solid var(--color-rule); display: grid; gap: var(--space-3xs); }
+.dish figcaption p { color: var(--color-muted); }
 
 /* reviews */
 .reviews { padding-block: var(--section-gap-s) var(--section-gap-s); background: var(--color-paper-2); border-block: var(--rule-bar) solid var(--color-rule); }
@@ -117,14 +128,16 @@ a:not([class]):hover { background: var(--color-accent); color: var(--color-accen
 
 @media (max-width: 64rem) {
   .mast__link:not(.mast__link--ink) { display: none; }
-  .hero__stage { height: min(calc(100svh - 64px), 46rem); min-height: 34rem; }
-  .photo.hero__media { bottom: auto; height: 72%; }
-  .hero__media > img { object-position: 58% 50%; }
-  .hero__stage::after { background: linear-gradient(0deg, var(--color-ink) 0%, var(--color-ink) 30%, color-mix(in oklab, var(--color-ink) 55%, transparent) 44%, transparent 60%); }
-  .hero__block { left: var(--gutter); right: var(--gutter); bottom: var(--space-xl); width: auto; }
+  .hero__stage { height: min(calc(100svh - 64px), 52rem); min-height: 34rem; }
+  .hero__bg { display: none; }
+  .photo.hero__media { inset: 0; height: 100%; width: 100%; aspect-ratio: auto; }
+  .hero__media > img { object-position: 50% 42%; }
+  .hero__stage::after { z-index: 3; background: linear-gradient(0deg, color-mix(in oklab, var(--color-ink) 92%, transparent) 0%, color-mix(in oklab, var(--color-ink) 70%, transparent) 30%, transparent 55%); }
+  .hero__block { z-index: 4; top: auto; transform: none; left: var(--gutter); right: var(--gutter); bottom: var(--space-xl); width: auto; }
   .hero h1 { font-size: clamp(2.75rem, 12vw, 4.5rem); max-width: none; }
   .head { grid-template-columns: minmax(0, 1fr); gap: var(--space-sm); }
   .menu__cells, .reviews__cells { grid-template-columns: minmax(0, 1fr); }
+  .menu__dishes { grid-template-columns: minmax(0, 1fr); }
   .photo.menu__photo { min-height: 0; aspect-ratio: 4 / 5; }
   .visit__cells { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); }
   .photo.visit__facade { grid-column: 1 / -1; grid-row: auto; min-height: 0; aspect-ratio: 4 / 5; }

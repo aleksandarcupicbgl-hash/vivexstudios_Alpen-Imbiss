@@ -33,8 +33,9 @@
   <main id="main">
     <section class="hero" aria-labelledby="hero-title">
       <div class="hero__stage">
-        <figure class="photo hero__media" data-slot="essen-1" data-alt="Ein Döner-Teller am Fenster: Fleisch vom Spieß, Salat, Rotkraut, Joghurtsauce und Pommes">
-          <img src="images/hero-teller-1360.jpg" srcset="images/hero-teller-800.jpg 800w, images/hero-teller-1360.jpg 1360w" sizes="100vw" width="1360" height="768" alt="Ein Döner-Teller am Fenster: Fleisch vom Spieß mit Tomaten, Gurken, Eisbergsalat, Rotkraut, Joghurtsauce und Pommes, dahinter die Milchglasscheibe mit den Bergen" fetchpriority="high">
+        <img class="hero__bg" src="images/hero-doener-768.jpg" width="768" height="1360" alt="" aria-hidden="true">
+        <figure class="photo hero__media" data-slot="essen-1" data-alt="Ein Döner im Brot in Papier, auf der Theke im blauen Licht, dahinter der Spieß und die Speisetafeln">
+          <img src="images/hero-doener-768.jpg" width="768" height="1360" alt="Ein Döner im Fladenbrot mit Hähnchen, Tomate, Rotkraut und Krautsalat, in Papier auf der Edelstahltheke, im blauen Licht, dahinter unscharf der Drehspieß und die Speisetafeln" fetchpriority="high">
         </figure>
         <div class="hero__block">
           <h1 id="hero-title">Döner vom Spieß</h1>
@@ -65,6 +66,16 @@
           </ol>
           <figure class="photo menu__photo" data-slot="theke" data-alt="Die Theke mit Drehspieß und den beleuchteten Speisetafeln">
             <img src="images/theke-1200.jpg" srcset="images/theke-800.jpg 800w, images/theke-1200.jpg 1200w" sizes="(min-width: 64rem) 40vw, 100vw" width="1200" height="1600" alt="Die Theke: der Drehspieß hinter der Glasvitrine, darüber die beleuchteten Speisetafeln" loading="lazy" style="object-position: 38% 50%">
+          </figure>
+        </div>
+        <div class="cells menu__dishes">
+          <figure class="dish">
+            <div class="dish__pic"><img src="images/gericht-doener.jpg" width="620" height="890" alt="Ein Döner im Fladenbrot mit Tomate, Rotkraut, Salat und Hähnchen, eingeschlagen in Papier" loading="lazy"></div>
+            <figcaption><h3>Döner</h3><p>Im Fladenbrot, mit Salat, Tomate und Rotkraut.</p></figcaption>
+          </figure>
+          <figure class="dish">
+            <div class="dish__pic"><img src="images/gericht-teller.jpg" width="768" height="584" alt="Ein Döner-Teller mit Fleisch vom Spieß, Pommes, Salat, roten Zwiebeln, Joghurtsauce und scharfer Sauce" loading="lazy"></div>
+            <figcaption><h3>Döner-Teller</h3><p>Fleisch vom Spieß mit Pommes, Salat und Sauce.</p></figcaption>
           </figure>
         </div>
       </div>

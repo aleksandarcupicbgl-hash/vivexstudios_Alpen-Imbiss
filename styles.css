@@ -1,5 +1,5 @@
 /* Hallmark · shape: Poster Menu (hero, boxed menu, statement, visit cells, mountain footer) · genre: editorial · theme: Brutal (deal 3/3, seed ner-imbiss-nchen-streetfood-7f01·7f7af480·2026-12-06·r0) · job: visit · draw: manual
- * hero: Poster, the owner's döner in the counter's blue light: wide, the photo stands sharp at full height on the right over its own blurred light, the head on that light at left; under 64rem the photo fills the screen and the head sits on the steel at its foot (by request: no block) · nav: ruled cells, Route as the ink cell · footer: ink band with one line · imagery: owner photographs in full colour (food must read as food, so the duotone is lifted), plate, counter, facade, room · signature: the plate whole beside a black block of capitals, the sign's blue mountains as the one colour, cut huge into the footer
+ * hero: Poster, the owner's döner in the counter's blue light: wide, the whole photo stands sharp at full height, its edges melting into its own blurred light across the full width, the head on that light at left; under 64rem the photo fills the screen and the head sits on the steel at its foot (by request: no block) · nav: ruled cells, Route as the ink cell · footer: ink band with one line · imagery: owner photographs in full colour (food must read as food, so the duotone is lifted), plate, counter, facade, room · signature: the plate whole beside a black block of capitals, the sign's blue mountains as the one colour, cut huge into the footer
  * axes: light/grotesk-heavy/chromatic-blue · posture: committed · contrast: pass · fold: pass · surface: absolute (dish cells only) · v2.0.0 */
 /* Hallmark · pre-emit critique: P4 H4 E4 S4 R4 V4 · weakest: S, the menu has no prices, so the index carries numbers and the counter photo carries the boards */
 /* Hallmark · answered: the Tripadvisor badge keeps its brand green (owl in ink on the green disc), the only second colour, because it is their mark, not ours; the five review stars are gold, the rating's own colour, set beside the green */
@@ -47,8 +47,8 @@ a:not([class]):hover { background: var(--color-accent); color: var(--color-accen
 /* hero */
 .hero { border-bottom: var(--rule-bar) solid var(--color-rule); background: var(--color-ink); color: var(--color-paper); }
 .hero__stage { --hero-off: clamp(var(--space-xl), calc((100% - var(--container)) / 2 + var(--gutter)), 10rem); position: relative; width: 100%; height: clamp(36rem, calc(100dvh - 67px), 60rem); overflow: hidden; isolation: isolate; }
-.hero__bg { position: absolute; inset: -8%; width: 116%; height: 116%; max-width: none; object-fit: cover; object-position: 50% 12%; filter: blur(48px) brightness(0.5) saturate(1.4); z-index: 0; }
-.photo.hero__media { color: var(--color-paper); position: absolute; z-index: 2; top: 0; bottom: 0; right: var(--hero-off); left: auto; height: auto; aspect-ratio: 768 / 1360; background: var(--color-ink); }
+.hero__bg { position: absolute; inset: -8%; width: 116%; height: 116%; max-width: none; object-fit: cover; object-position: 50% 12%; filter: blur(36px) brightness(0.55) saturate(1.4); z-index: 0; }
+.photo.hero__media { color: var(--color-paper); position: absolute; z-index: 2; top: 0; bottom: 0; right: calc(var(--hero-off) * 0.5); left: auto; height: auto; aspect-ratio: 768 / 1360; background: transparent; outline: 0; -webkit-mask-image: linear-gradient(90deg, transparent 0%, var(--color-ink) 11%, var(--color-ink) 93%, transparent 100%); mask-image: linear-gradient(90deg, transparent 0%, var(--color-ink) 11%, var(--color-ink) 93%, transparent 100%); }
 .hero__media > img { object-fit: cover; object-position: 50% 50%; }
 .hero__stage::after { content: ""; position: absolute; inset: 0; z-index: 1; pointer-events: none; background: linear-gradient(90deg, color-mix(in oklab, var(--color-ink) 55%, transparent) 0%, color-mix(in oklab, var(--color-ink) 20%, transparent) 55%, transparent 100%); }
 .hero__block { position: absolute; z-index: var(--z-raised); left: var(--hero-off); top: 50%; transform: translateY(-50%); width: min(40rem, 46%); display: grid; gap: var(--space-lg); color: var(--color-paper); }
@@ -130,7 +130,7 @@ a:not([class]):hover { background: var(--color-accent); color: var(--color-accen
   .mast__link:not(.mast__link--ink) { display: none; }
   .hero__stage { height: min(calc(100svh - 64px), 52rem); min-height: 34rem; }
   .hero__bg { display: none; }
-  .photo.hero__media { inset: 0; height: 100%; width: 100%; aspect-ratio: auto; }
+  .photo.hero__media { inset: 0; height: 100%; width: 100%; aspect-ratio: auto; -webkit-mask-image: none; mask-image: none; }
   .hero__media > img { object-position: 50% 42%; }
   .hero__stage::after { z-index: 3; background: linear-gradient(0deg, color-mix(in oklab, var(--color-ink) 92%, transparent) 0%, color-mix(in oklab, var(--color-ink) 70%, transparent) 30%, transparent 55%); }
   .hero__block { z-index: 4; top: auto; transform: none; left: var(--gutter); right: var(--gutter); bottom: var(--space-xl); width: auto; }
